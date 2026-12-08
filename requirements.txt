@@ -1,0 +1,6 @@
+# Libraries required for app(2).py
+# Install using: pip install -r requirements.txt
+
+streamlit
+pandas
+scikit-learn
